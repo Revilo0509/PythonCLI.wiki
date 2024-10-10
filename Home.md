@@ -13,6 +13,11 @@ Returns the string of the menu option that was selected unless ReturnINT is true
 Creates a loading bar specified by LoadingBarName with completionrate of 0.
 
 
+**UpdateLoadingBar(LoadingBarName="", CompletionPercentage=0)**
+
+Updates the specified loading bar to the speficied completion percentage
+
+
 **RemoveLoadingBar(LoadingBarName="")**
 
 Removes a loading bar specified by LoadingBarName.
